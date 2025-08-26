@@ -1,0 +1,25 @@
+body {
+    background-color: rgb(14, 13, 13);
+}
+
+.conteneur {
+    color: white;
+}
+
+ul li {
+    text-decoration: underline;
+    color: rgb(223, 10, 10);
+    font-size: 25px;
+}
+
+.certifications {
+    margin-top: 40px;
+}
+
+.certifications dl {
+    margin-left: 30px;
+}
+
+.certifications dl dt {
+    margin-top: 20px;
+}

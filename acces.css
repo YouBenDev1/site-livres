@@ -1,0 +1,11 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #43067c;
+    text-align: center;
+    margin-top: 250px;
+}
+
+header {
+    font-weight: bold;
+    color: rgb(5, 166, 206);
+}

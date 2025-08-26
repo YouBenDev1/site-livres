@@ -1,0 +1,50 @@
+body {
+    background-image: url("livre01.jpg");
+    background-size: contain;
+}
+
+.conteneur {
+    margin: auto;
+    height: 1000px;
+}
+
+.menu, .boutons div {
+    border: 2px solid black;
+    background-color: #223;
+}
+
+ul li {
+    display: inline-block;
+    margin-left: 150px;
+}
+
+span {
+    color: green;
+}
+
+.boutons {
+    padding-left: 500px;
+    margin: 100px;
+}
+
+.boutons div {
+    padding: 10px;
+    border-radius: 9px;
+    margin: 50px;
+}
+
+.boutons a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    font-size: 30px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    height: 80px;
+    padding-bottom: 200px;
+}
